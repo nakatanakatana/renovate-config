@@ -1,6 +1,6 @@
 {
   "extends": [
-    "github>nakatanakatana/renovate-config#0.0.2"
+    "github>nakatanakatana/renovate-config#0.0.3"
   ]
 }
 
